@@ -1745,5 +1745,460 @@ export const recipes = [
     ],
     "unspecified": "",
     "components": []
+  },
+  {
+    "id": "mutton-keema-curry",
+    "title": "Keema Recipe (Mutton Keema Curry)",
+    "category": "Main",
+    "cuisine": "Indian",
+    "ingredients": [
+      [
+        "2 tbsp",
+        "oil or ghee"
+      ],
+      [
+        "1 small",
+        "bay leaf, or 1 sprig curry leaves"
+      ],
+      [
+        "1–2 inch piece",
+        "cinnamon"
+      ],
+      [
+        "2–3",
+        "cloves"
+      ],
+      [
+        "2–3",
+        "green cardamom pods"
+      ],
+      [
+        "1",
+        "green chile, deseeded and chopped (optional)"
+      ],
+      [
+        "1 cup",
+        "finely chopped onions (about 2 medium)"
+      ],
+      [
+        "1 tbsp",
+        "ginger-garlic paste"
+      ],
+      [
+        "300 g",
+        "minced meat (keema)"
+      ],
+      [
+        "¼ tsp",
+        "turmeric"
+      ],
+      [
+        "¾–1 tsp",
+        "Kashmiri red chile powder, to taste"
+      ],
+      [
+        "1–1½ tsp",
+        "garam masala, mutton masala, kitchen king masala or biryani masala"
+      ],
+      [
+        "⅓ tsp",
+        "salt, to taste"
+      ],
+      [
+        "2 tbsp",
+        "finely chopped mint"
+      ],
+      [
+        "¼–½ cup",
+        "tomato purée, or 1 medium tomato finely chopped"
+      ],
+      [
+        "¼ cup",
+        "hot water, or more as needed"
+      ],
+      [
+        "2 tbsp",
+        "finely chopped cilantro"
+      ],
+      [
+        "",
+        "lemon juice, to finish"
+      ]
+    ],
+    "steps": [
+      "Sizzle the whole spices in oil or ghee. Add the onion and optional green chile; cook over medium heat until golden.",
+      "Stir in the ginger-garlic paste for about 1 minute. Add the mince, break it up and sauté for 3–4 minutes on low to medium.",
+      "Mix in the ground spices, salt and mint. Cook on low for 3–4 minutes, then cover and cook on the lowest heat for 8–10 minutes.",
+      "Stir in the tomato and cook for 5–6 minutes. Add the hot water, cover and simmer until the meat is tender and cooked through.",
+      "Adjust the seasoning and cook uncovered if you want it drier. Finish with cilantro and a squeeze of lemon."
+    ],
+    "notes": [
+      "Makes 3 servings."
+    ],
+    "source": "https://www.indianhealthyrecipes.com/keema-recipe-mutton-keema-curry/",
+    "unspecified": "",
+    "components": []
+  },
+  {
+    "id": "baked-chicken-wings",
+    "title": "Baked Chicken Wings (SUPER CRISPY)",
+    "category": "Main",
+    "cuisine": null,
+    "ingredients": [
+      [
+        "3 lb",
+        "chicken wings, divided into flats and drumettes"
+      ],
+      [
+        "2 tbsp",
+        "baking powder"
+      ],
+      [
+        "2 tsp",
+        "kosher salt"
+      ],
+      [
+        "1½ tsp",
+        "ground white pepper"
+      ],
+      [
+        "2 tsp",
+        "neutral oil"
+      ]
+    ],
+    "steps": [
+      "Heat the oven to 425°F convection or 450°F regular bake. Pat the wings dry and toss them with the oil.",
+      "Mix the baking powder, salt and pepper. Sift half onto the wings, toss, then sift and toss with the rest.",
+      "Space the wings on a wire rack over a foil-lined baking sheet.",
+      "Bake for 30 minutes, flip, then bake another 15–25 minutes depending on size. Look for crisp skin and an internal temperature of at least 165°F.",
+      "Serve plain or toss with your favorite sauce."
+    ],
+    "notes": [
+      "After flipping: small wings 15 min, medium 20 min, large 25 min."
+    ],
+    "source": "https://cjeatsrecipes.com/baked-chicken-wings/#wprm-recipe-container-14681",
+    "unspecified": "",
+    "components": []
+  },
+  {
+    "id": "zucchini-curry",
+    "title": "Zucchini Curry (Indian Courgette Curry)",
+    "category": "Sides",
+    "cuisine": null,
+    "ingredients": [
+      [
+        "500 g",
+        "zucchini"
+      ],
+      [
+        "3 tbsp",
+        "oil"
+      ],
+      [
+        "1 tsp",
+        "cumin seeds"
+      ],
+      [
+        "1 tsp",
+        "red chile powder"
+      ],
+      [
+        "1 tsp",
+        "ground turmeric"
+      ],
+      [
+        "1 tsp",
+        "ground coriander"
+      ],
+      [
+        "1 tsp",
+        "ground cumin"
+      ],
+      [
+        "1 tsp",
+        "sugar (optional)"
+      ],
+      [
+        "1 tsp",
+        "lemon juice (optional)"
+      ],
+      [
+        "To taste",
+        "salt"
+      ]
+    ],
+    "steps": [
+      "Rinse, dry and chop the zucchini. Heat the oil in a skillet and let the cumin seeds sizzle.",
+      "Toss in the zucchini, ground spices and salt. Stir-fry over medium-high heat until the zucchini is golden and tender. Lower the heat if it starts to stick.",
+      "Add the optional sugar and lemon juice, toss and serve hot."
+    ],
+    "notes": [
+      "Makes 4 side servings."
+    ],
+    "source": "https://www.jcookingodyssey.com/zucchini-curry/#recipe",
+    "unspecified": "",
+    "components": []
+  },
+  {
+    "id": "coq-au-vin",
+    "title": "Julia Child’s Coq au Vin",
+    "category": "Main",
+    "cuisine": null,
+    "ingredients": [
+      [
+        "4",
+        "chicken thighs"
+      ],
+      [
+        "4",
+        "chicken drumsticks"
+      ],
+      [
+        "1½ cups",
+        "red wine"
+      ],
+      [
+        "1 cup",
+        "chicken stock"
+      ],
+      [
+        "¼ cup",
+        "brandy (optional)"
+      ],
+      [
+        "3 strips",
+        "thick-cut bacon or lardons, cut into ½-inch pieces"
+      ],
+      [
+        "1 tsp each",
+        "sea salt and pepper, divided"
+      ],
+      [
+        "1 medium",
+        "onion, quartered and thinly sliced"
+      ],
+      [
+        "4 medium",
+        "carrots, cut into 1-inch pieces"
+      ],
+      [
+        "4 cloves",
+        "garlic, minced"
+      ],
+      [
+        "2 tbsp",
+        "tomato paste"
+      ],
+      [
+        "2 tsp",
+        "fresh thyme leaves"
+      ],
+      [
+        "8 oz",
+        "mushrooms, thickly sliced"
+      ],
+      [
+        "8 oz",
+        "peeled pearl onions"
+      ]
+    ],
+    "components": [
+      {
+        "title": "Beurre manié",
+        "ingredients": [
+          [
+            "2 tbsp",
+            "flour"
+          ],
+          [
+            "2 tbsp",
+            "softened butter"
+          ]
+        ]
+      }
+    ],
+    "steps": [
+      "Pour the wine, stock and optional brandy over the chicken while you prep the vegetables. Crisp the bacon over medium-high heat, about 8 minutes; set it aside.",
+      "Lift the chicken out and save the liquid. Pat the pieces dry and use half the salt and pepper. Sear skin-side down first, then brown the other side, 8–10 minutes total. Set aside. Leave 2 tbsp drippings in the pan and reserve the rest.",
+      "Brown the onion and carrots for 7–8 minutes. Stir in the garlic for 1 minute. Make room for the tomato paste and cook it until darker and fragrant.",
+      "Add the reserved wine mixture and remaining salt and pepper. Scrape up the browned bits and boil for 5 minutes. Return the chicken, add thyme, cover and simmer on low for 20 minutes.",
+      "Separately brown the mushrooms in 1 tbsp reserved drippings or olive oil for about 10 minutes. Add the pearl onions to the chicken and cook for another 10 minutes, until the chicken is cooked through.",
+      "Take out the chicken and stir the kneaded flour-butter paste into the sauce until thickened. Adjust the seasoning, return the chicken and scatter the cooked bacon, mushrooms and a little thyme on top."
+    ],
+    "notes": [
+      "Gluten-free thickener: 2 tbsp tapioca starch + 1 tbsp softened butter. Dairy-free: 2 tbsp flour + 2 tbsp dairy-free margarine."
+    ],
+    "source": "https://www.theendlessmeal.com/julia-childs-coq-au-vin/#wprm-recipe-container-59930",
+    "unspecified": ""
+  },
+  {
+    "id": "chawanmushi",
+    "title": "Chawanmushi (Japanese Savory Steamed Egg Custard)",
+    "category": "Sides",
+    "cuisine": null,
+    "ingredients": [
+      [
+        "2",
+        "chicken tenders"
+      ],
+      [
+        "8 thin slices",
+        "kamaboko fish cake"
+      ],
+      [
+        "1.8 oz",
+        "shimeji mushrooms (about ½ pack)"
+      ],
+      [
+        "4 sprigs",
+        "mitsuba, or 1 scallion"
+      ],
+      [
+        "8",
+        "precooked ginkgo nuts (optional)"
+      ],
+      [
+        "1 tbsp",
+        "sake"
+      ]
+    ],
+    "components": [
+      {
+        "title": "Custard",
+        "ingredients": [
+          [
+            "3 large",
+            "eggs (about 150 g without shells)"
+          ],
+          [
+            "1¾ cups listed",
+            "dashi, cooled; use the weight ratio when measuring"
+          ],
+          [
+            "1 tsp",
+            "mirin"
+          ],
+          [
+            "1 tsp",
+            "soy sauce, preferably usukuchi"
+          ],
+          [
+            "½ tsp",
+            "Diamond Crystal kosher salt; use ¼ tsp table salt or match by weight"
+          ]
+        ]
+      }
+    ],
+    "steps": [
+      "Weigh the eggs. Add 2½ times that weight in room-temperature or lukewarm dashi (375 mL for 150 g eggs). Whisk in the mirin, soy sauce and salt, then strain through a fine sieve.",
+      "Chop the chicken into ½-inch pieces and soak in sake for 10 minutes. Trim and separate the mushrooms; knot the mitsuba or slice the scallion.",
+      "Set water to reach halfway up four 200 mL lidded cups. Remove the cups and bring the water to a boil.",
+      "Put chicken, mushrooms and optional ginkgo nuts in the cups. Top with fish cake and greens. Fill each cup about 80% with custard and skim bubbles.",
+      "Lower the bath to 176–194°F. Set the lidded cups in the bath and leave the pot lid ajar. Cook about 20 minutes, or 15 without chicken. Check for a set custard and clear liquid on a skewer, then serve warm."
+    ],
+    "notes": [
+      "Vegetarian: use kombu dashi and skip the chicken and fish cake."
+    ],
+    "source": "https://www.justonecookbook.com/chawanmushi-savory-steamed-egg-custard/#recipe",
+    "unspecified": ""
+  },
+  {
+    "id": "easy-streusel-pumpkin-bread",
+    "title": "Easy Streusel Pumpkin Bread",
+    "category": "Desserts",
+    "cuisine": null,
+    "ingredients": [
+      [
+        "1 (15 oz) can",
+        "plain pumpkin purée"
+      ],
+      [
+        "¾ cup (150 g)",
+        "vegetable oil"
+      ],
+      [
+        "1 cup (213 g)",
+        "light brown sugar"
+      ],
+      [
+        "½ cup (100 g)",
+        "granulated sugar"
+      ],
+      [
+        "2 large (100 g)",
+        "eggs"
+      ],
+      [
+        "1½ tsp (6 g)",
+        "baking powder"
+      ],
+      [
+        "¾ tsp (4.5 g)",
+        "baking soda"
+      ],
+      [
+        "¾ tsp (2.25 g)",
+        "kosher salt"
+      ],
+      [
+        "5 tsp (13 g)",
+        "ground cinnamon"
+      ],
+      [
+        "½ tsp (0.75 g)",
+        "freshly grated nutmeg"
+      ],
+      [
+        "¼ tsp (0.5 g)",
+        "ground ginger"
+      ],
+      [
+        "Pinch (0.1 g)",
+        "ground cloves"
+      ],
+      [
+        "2 cups (260 g)",
+        "all-purpose flour"
+      ]
+    ],
+    "components": [
+      {
+        "title": "Streusel",
+        "ingredients": [
+          [
+            "½ cup (65 g)",
+            "all-purpose flour"
+          ],
+          [
+            "6 tbsp (80 g)",
+            "light or dark brown sugar"
+          ],
+          [
+            "½ tsp (1.3 g)",
+            "ground cinnamon"
+          ],
+          [
+            "¼ tsp (0.75 g)",
+            "kosher salt"
+          ],
+          [
+            "¼ cup (57 g)",
+            "unsalted butter, melted"
+          ]
+        ]
+      }
+    ],
+    "steps": [
+      "Mix the dry streusel ingredients, stir in the melted butter until clumpy, then refrigerate.",
+      "Heat the oven to 350°F. Grease a 9 × 5-inch loaf pan and line it with a parchment sling.",
+      "Whisk the pumpkin, oil and sugars, then whisk in the eggs one at a time. Whisk in the leaveners and salt, then the spices. Fold in the flour just until combined.",
+      "Add the batter and chilled crumbs to the pan. Set it on a baking sheet on the middle rack. Bake for 65–80 minutes. A tester should come out clean or with a few crumbs; tent loosely with foil if the top browns too fast.",
+      "Cool in the pan for 10–15 minutes, then lift the loaf out to finish cooling."
+    ],
+    "notes": [
+      "The recipe calls for one 15 oz can of pumpkin; use the can size rather than the source’s conflicting gram figure."
+    ],
+    "source": "https://www.thepancakeprincess.com/easy-streusel-pumpkin-bread/#recipe",
+    "unspecified": ""
   }
 ];

@@ -2200,5 +2200,101 @@ export const recipes = [
     ],
     "source": "https://www.thepancakeprincess.com/easy-streusel-pumpkin-bread/#recipe",
     "unspecified": ""
+  },
+  {
+    "id": "masoor-dal",
+    "title": "Masoor Dal (Red Lentil Dal)",
+    "category": "Main",
+    "cuisine": "Indian",
+    "ingredients": [
+      [
+        "½ cup (95 g)",
+        "masoor dal (red lentils)"
+      ],
+      [
+        "2 tbsp (23 g)",
+        "moong dal (optional)"
+      ],
+      [
+        "2 medium (½–¾ cup)",
+        "tomatoes, deseeded and chopped"
+      ],
+      [
+        "1",
+        "green chili (optional)"
+      ],
+      [
+        "1¼–1½ cups",
+        "water; add ¼ cup if using moong dal"
+      ],
+      [
+        "1–2 tbsp",
+        "ghee, or 1 tbsp oil or 2 tbsp butter"
+      ],
+      [
+        "1",
+        "dried red chili, broken"
+      ],
+      [
+        "2 cloves",
+        "garlic, chopped"
+      ],
+      [
+        "¼ tsp",
+        "mustard seeds (optional)"
+      ],
+      [
+        "½ tsp",
+        "cumin seeds"
+      ],
+      [
+        "1 pinch",
+        "asafoetida (hing)"
+      ],
+      [
+        "½ tsp",
+        "salt, adjusted to taste"
+      ],
+      [
+        "¼–½ tsp",
+        "Kashmiri red chili powder; up to ¾ tsp for more heat"
+      ],
+      [
+        "¼ tsp",
+        "turmeric"
+      ],
+      [
+        "⅛ tsp",
+        "garam masala, adjusted to taste"
+      ],
+      [
+        "½ tsp",
+        "kasuri methi (dried fenugreek leaves), crushed"
+      ],
+      [
+        "2 tbsp",
+        "coriander leaves, finely chopped"
+      ],
+      [
+        "1–2 tbsp",
+        "lemon juice, to serve"
+      ]
+    ],
+    "steps": [
+      "Rinse the lentils several times and drain. Put them in a pot with the tomatoes, green chili and water.",
+      "Bring to a boil, then lower the heat and simmer until the lentils are soft. Skim off foam and add hot water as needed. Alternatively, use a stovetop pressure cooker over medium heat for 1–2 whistles, then let the pressure fall before opening.",
+      "Mash the lentils to the texture you like. Loosen with 2–3 tbsp hot water if needed.",
+      "Heat the ghee, oil or butter in a small pan over medium heat. Add mustard seeds if using, cumin, dried chili and garlic. Cook until the garlic is lightly golden.",
+      "Take the pan off the heat and stir in hing, chili powder, turmeric and garam masala. Immediately stir the seasoned fat into the lentils.",
+      "Add salt and crushed kasuri methi. Simmer for 2 minutes, taste and adjust. Finish with lemon juice and coriander; serve with rice or roti."
+    ],
+    "notes": [
+      "Serves 2–3. Prep about 5 minutes; cooking about 20 minutes.",
+      "Instant Pot: use 1 cup water, plus ¼ cup if adding moong dal. On Sauté, heat the fat with mustard, cumin, dried chili and garlic. When sizzling, add tomatoes, salt, chili powder, hing, garam masala and turmeric; cook for 1 minute. Stir in rinsed lentils, green chili and water, scraping the base clean. Seal and pressure cook for 7 minutes; allow natural pressure release. Stir in kasuri methi, adjust thickness on Sauté with hot water if needed, and finish with lemon and coriander.",
+      "Adapted from Swasthi Shreekanth’s recipe card; ingredient amounts checked at the original 1× scale."
+    ],
+    "source": "https://www.indianhealthyrecipes.com/masoor-dal-recipe/#wprm-recipe-container-36819",
+    "unspecified": "",
+    "components": []
   }
 ];

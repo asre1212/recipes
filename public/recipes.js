@@ -2350,7 +2350,9 @@ export const recipes = [
       "Fold in the drained chiura and toss gently until the turmeric coats it evenly.",
       "Stir in the peanuts and the finishing ghee. Salt to taste and serve, with lime if you like."
     ],
-    "notes": [],
+    "notes": [
+      "Variation: Dice and sauté potato until tender, then fold it into the rice. Season a little more generously with spice and salt to taste. Keep the chiura soft and fold in cubed cheese just before serving."
+    ],
     "source": "https://www.youtube.com/watch?v=nQlCeT4oDAw",
     "unspecified": "",
     "components": []

@@ -2296,5 +2296,63 @@ export const recipes = [
     "source": "https://www.indianhealthyrecipes.com/masoor-dal-recipe/#wprm-recipe-container-36819",
     "unspecified": "",
     "components": []
+  },
+  {
+    "id": "chiura-khaja",
+    "title": "Chiura Khaja",
+    "category": "Main",
+    "cuisine": "Other",
+    "ingredients": [
+      [
+        "1 cup",
+        "flattened rice (chiura)"
+      ],
+      [
+        "1 tbsp",
+        "oil or ghee, for the pan"
+      ],
+      [
+        "8–10",
+        "curry leaves"
+      ],
+      [
+        "¼ tsp",
+        "turmeric"
+      ],
+      [
+        "1 tbsp",
+        "green chili, chopped"
+      ],
+      [
+        "½ cup",
+        "onion, chopped"
+      ],
+      [
+        "1–2 tbsp",
+        "roasted peanuts"
+      ],
+      [
+        "1 tbsp",
+        "ghee, to finish"
+      ],
+      [
+        "To taste",
+        "salt"
+      ],
+      [
+        "1 wedge",
+        "lime, optional"
+      ]
+    ],
+    "steps": [
+      "Rinse the chiura in a sieve. Let it drain, then gently separate the flakes.",
+      "Warm the oil or ghee in a pan. Stir in the curry leaves, turmeric, chili and onion. Cook until the onion is soft and lightly golden.",
+      "Fold in the drained chiura and toss gently until the turmeric coats it evenly.",
+      "Stir in the peanuts and the finishing ghee. Salt to taste and serve, with lime if you like."
+    ],
+    "notes": [],
+    "source": "https://www.youtube.com/watch?v=nQlCeT4oDAw",
+    "unspecified": "",
+    "components": []
   }
 ];

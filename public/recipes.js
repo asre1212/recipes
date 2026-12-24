@@ -2356,5 +2356,75 @@ export const recipes = [
     "source": "https://www.youtube.com/watch?v=nQlCeT4oDAw",
     "unspecified": "",
     "components": []
+  },
+  {
+    "id": "italian-rainbow-cookies",
+    "title": "Italian Rainbow Cookies",
+    "category": "Desserts",
+    "cuisine": null,
+    "source": "https://www.wellseasonedstudio.com/italian-rainbow-cookies/",
+    "ingredients": [
+      [
+        "4 large",
+        "eggs, separated"
+      ],
+      [
+        "200g",
+        "granulated sugar, divided"
+      ],
+      [
+        "227g",
+        "almond paste, or one 7 oz tube"
+      ],
+      [
+        "280g",
+        "unsalted butter, softened"
+      ],
+      [
+        "1 tsp",
+        "almond extract"
+      ],
+      [
+        "240g",
+        "all-purpose flour"
+      ],
+      [
+        "½ tsp",
+        "kosher salt"
+      ],
+      [
+        "",
+        "red food coloring"
+      ],
+      [
+        "",
+        "green food coloring"
+      ],
+      [
+        "10 oz",
+        "raspberry preserves, warmed"
+      ],
+      [
+        "200g",
+        "semisweet chocolate"
+      ]
+    ],
+    "steps": [
+      "Heat oven to 350°F. Grease/flour three 9×13-inch pans; line with parchment overhanging 2 inches.",
+      "Whip whites stiff. Gradually add 50g sugar; beat glossy, 2–3 minutes.",
+      "Beat paste with remaining 150g sugar, 3 minutes. Cream in butter, 3 minutes; beat in yolks and extract, 2 minutes. Briefly mix in flour and salt.",
+      "Fold whites in twice. Divide evenly; tint thirds red and green (6–8 drops each); leave one plain.",
+      "Spread thinly. Bake layers individually, 8–10 minutes until set; cool completely.",
+      "Stack green, half the preserves, plain, remaining preserves, then red; peel away parchment. Cover, weight evenly with another pan and books; refrigerate 8 hours or overnight.",
+      "Unweight; let stand briefly. Melt chocolate in 30-second bursts. Trim edges; coat each side with half the chocolate, chilling the first side 10–15 minutes before flipping.",
+      "Freeze about 10 minutes. Cut 6 strips × 16 pieces. If frozen solid, soften slightly first."
+    ],
+    "notes": [
+      "Yield: 96 cookies.",
+      "Variations: Use slightly more jam between the layers. Choose very dark chocolate. For creaming the almond paste, use only as much sugar as needed; no fixed reduced amount. Original ingredient quantities are retained above.",
+      "Recipe credit: Well Seasoned Studio — https://www.wellseasonedstudio.com/italian-rainbow-cookies/"
+    ],
+    "unspecified": "",
+    "components": []
   }
 ];

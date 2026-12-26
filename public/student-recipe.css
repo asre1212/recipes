@@ -106,3 +106,6 @@ html[data-recipe-font="kristi"] .recipe .ingredients ul{font-size:32px}html[data
 
 /* Combination index uses the notebook paper with a simple, readable list. */
 .combinations .combination-list{padding-left:1.4rem;margin:1.5rem 0;line-height:1.6}.combinations .combination-list h2{font-size:clamp(20px,4.5vw,28px);margin:0 0 .5rem}.combinations .combination-list ul{list-style:none;padding:0;margin:0}.combinations .combination-list li li{margin:.25rem 0;overflow-wrap:anywhere}.combinations .combination-page-number,.combinations .combination-unavailable{font-size:.85em;color:#586879}.combinations .combination-list a{display:inline-block;padding:4px 0}
+
+/* A standalone, tappable Contents chapter heading; retain normal page-number size. */
+.contents .combination-toc .toc-heading h2{width:100%}.contents .combination-toc .toc-entry{font-size:inherit;font-family:inherit;font-weight:inherit;font-style:inherit}

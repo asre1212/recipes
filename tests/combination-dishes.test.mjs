@@ -4,11 +4,13 @@ import {arrangeReadingBook,defaultSections,moveSection} from '../public/sections
 import {bookPages,combinationPage,combinationRoute,pageNavigation,pageForRecipe,pageLabel} from '../public/book-pages.js';
 import {contentsPage} from '../public/contents.js';
 const build=(source=recipes,sections=defaultSections,mode='alphabetical',manualIds=null)=>bookPages(arrangeReadingBook(source,sections,mode,manualIds),sections);
-test('Combination dishes is the last Main item and an actual page with contiguous numbers and correct navigation',()=>{
+test('Combination dishes is a top-level chapter after Main and an actual page with contiguous numbers and correct navigation',()=>{
  const ordered=arrangeReadingBook(recipes,defaultSections),pages=build(),c=pages.find(p=>p.route===combinationRoute),index=pages.indexOf(c),html=contentsPage(ordered,defaultSections,'','alphabetical');
  assert.equal(pages[index-1].recipe.category,'Main');assert.equal(pages[index+1].recipe.category,'Sides');assert.equal(c.number,index+3);assert.deepEqual(pages.map(p=>p.number),pages.map((_,i)=>i+3));
  assert.equal(pageNavigation(pages,pages[index-1].route).next,combinationRoute);assert.equal(pageNavigation(pages,pages[index+1].route).previous,combinationRoute);
  assert.deepEqual(pageNavigation(pages,combinationRoute),{number:c.number,previous:pages[index-1].route,next:pages[index+1].route});
+ assert.match(html,/<\/section><section class="toc-section combination-toc"><div class="toc-heading"><h2 class="toc-row"><a class="toc-entry" href="#combinations"><span class="toc-ink">Combination dishes<\/span>/);
+ assert.equal((html.match(/href="#combinations"/g)||[]).length,1);
  assert.ok(html.indexOf('href="'+combinationRoute+'"')>html.indexOf('href="'+pages[index-1].route+'"'));assert.ok(html.indexOf('href="'+combinationRoute+'"')<html.indexOf('>Sides</span>'));
  for(const p of pages)assert.match(html,new RegExp('href="'+p.route+'"[^]*?'+pageLabel(p.number)+'</span></a>'));
 });

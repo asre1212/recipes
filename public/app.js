@@ -7,6 +7,7 @@ import {autoBackupPage,bindAutoBackup,startAutoBackup} from './autobackup.js';
 import {trialSection,bindTrials} from './trials.js';
 import {defaultSections,arrangeReadingBook} from './sections.js';
 import {contentsPage,bindContents,contentsMenu,isReordering} from './contents.js';
+import {bookPages,combinationPage,combinationRoute,combinationTitle,pageNavigation} from './book-pages.js';
 import {recipes as bundledRecipes} from './recipes.js';
 import {initializeLibrary,loadLibrary,getSetting,setSetting,resetRecipe,saveBookState,initializeSections} from './storage.js';
 import {editorPage,bindEditor,backupPage,bindBackup,hasDraft,discardDraft} from './kitchen.js';
@@ -19,10 +20,9 @@ const book = document.querySelector('#book');
 const header=document.querySelector('.site-header');
 const headerAnchor=document.createComment('Notebook navigation mounts only on paper pages');header.before(headerAnchor);
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const pageNumber = recipe => recipes.indexOf(recipe) + 3;
 const footer = (number, previous, next) => `<footer class="page-footer"><a href="${previous}" aria-label="Previous page">Previous</a><a class="page-number" href="#contents" aria-label="Page ${number}. Back to contents">${String(number).padStart(2,'0')}<span>Contents</span></a>${next ? `<a href="${next}" aria-label="Next page">Next</a>` : '<span class="end-note">End of book</span>'}</footer>`;
-const entry = r => `<li><a class="toc-entry" href="#recipe/${escape(r.id)}"><span>${escape(r.title)}</span><span class="toc-rule" aria-hidden="true"></span><span class="toc-number">${String(pageNumber(r)).padStart(2,'0')}</span></a></li>`;
-function contents(){return contentsPage(recipes,sections,footer(2,'#cover',recipes.length?'#recipe/'+recipes[0].id:null),recipeOrder,manualRecipeIds);}
+const bookFooter=route=>{const nav=pageNavigation(bookPages(recipes,sections),route);return footer(nav.number,nav.previous,nav.next);};
+function contents(){const pages=bookPages(recipes,sections);return contentsPage(recipes,sections,footer(2,'#cover',pages[0]?.route),recipeOrder,manualRecipeIds);}
 function cover() {
  return `<article class="cover"><a class="bear-link" href="#contents" aria-label="Open the table of contents"><img class="bear" src="assets/bear.svg" alt="" width="500" height="700"></a></article>`;
 }
@@ -31,13 +31,12 @@ const ingredientList = (items,original=[]) => `<ul>${readerIngredients(items,ori
 const noteHTML=(note,source)=>typeof source==='string'&&source.startsWith('https://')&&note.includes(source)?note.split(source).map(escape).join(`<a href="${escape(source)}" target="_blank" rel="noopener noreferrer" style="overflow-wrap:anywhere">${escape(source)}</a>`):escape(note);
 const methodList = steps => `<ol>${steps.map(step=>`<li>${escape(step==='Toast the black sesame seeds and grind them with sugar.*'?'Toast the black sesame seeds and grind them with sugar.':step)}</li>`).join('')}</ol>`;
 function recipePage(record) {
-  const index = recipes.indexOf(record);
   const r=readerCopy(readerTemperatures(record));
   const supplied=bundledRecipes.find(b=>b.id===r.id)||bundledRecipes.find(b=>b.title===r.title);
   const original=supplied?readerCopy(readerTemperatures(supplied)):undefined;
   const art=recipeArt[r.id];const notes=readerNotes(r);const uncertainty=readerUncertainty(r,original);
   const sketch=art?`<figure class="recipe-illustration art-${art.size}" style="--sketch-tilt:${art.tilt||0}deg"><img class="dish-sketch" src="${art.src}" width="${art.width}" height="${art.height}" alt="${escape(art.alt)}">${art.companion?`<img class="companion-sketch" src="${art.companion.src}" width="${art.companion.width}" height="${art.companion.height}" alt="${escape(art.companion.alt)}">`:''}</figure>`:'';
-  return `<article class="paper recipe"><header class="recipe-heading"><h1>${r.title==='Brown Butter Miso Chocolate Chip Cookies' ? 'Brown Butter Miso<br>Chocolate Chip Cookies' : escape(r.title)}</h1><div class="title-underline" aria-hidden="true"></div></header><div class="recipe-grid ${notes.length || art&&art.placement!=='between' ? '' : 'no-margin'} ${art?'sketch-'+art.placement:''}"><section class="ingredients"><h2>Ingredients</h2>${ingredientList(r.ingredients,original?.ingredients)}${(r.components||[]).map(c=>`<section class="component"><h3>${escape(c.title)}</h3>${ingredientList(c.ingredients,original?.components?.find(x=>x.title===c.title)?.ingredients)}</section>`).join('')}</section>${art?.placement.startsWith('next-')?sketch:''}<aside class="margin">${notes.length ? `<div class="margin-note"><h2>Margin notes</h2>${notes.map(n=>`<p>${noteHTML(n,r.source)}</p>`).join('')}</div>` : ''}${art&&art.placement!=='between'&&!art.placement.startsWith('next-')?sketch:''}</aside></div>${art?.placement==='between'?sketch:''}${r.steps.length||(r.components||[]).some(c=>c.steps?.length)?'<section class="method"><h2>Method</h2>'+methodList(r.steps):''}${(r.components||[]).filter(c=>c.steps?.length).map(c=>`<h3>${escape(c.title)}</h3>${methodList(c.steps)}`).join('')}${r.steps.length||(r.components||[]).some(c=>c.steps?.length)?'</section>':''}${uncertainty ? `<aside class="unspecified"><p>${escape(uncertainty).replace(/^(\*.*?number\.)/,'<em>$1</em><br>')}</p></aside>` : ''}${trialSection(r)}</article><div class="recipe-outside-footer">${footer(index+3,index ? '#recipe/'+recipes[index-1].id : '#contents',recipes[index+1] ? '#recipe/'+recipes[index+1].id : null)}</div>`;
+  return `<article class="paper recipe"><header class="recipe-heading"><h1>${r.title==='Brown Butter Miso Chocolate Chip Cookies' ? 'Brown Butter Miso<br>Chocolate Chip Cookies' : escape(r.title)}</h1><div class="title-underline" aria-hidden="true"></div></header><div class="recipe-grid ${notes.length || art&&art.placement!=='between' ? '' : 'no-margin'} ${art?'sketch-'+art.placement:''}"><section class="ingredients"><h2>Ingredients</h2>${ingredientList(r.ingredients,original?.ingredients)}${(r.components||[]).map(c=>`<section class="component"><h3>${escape(c.title)}</h3>${ingredientList(c.ingredients,original?.components?.find(x=>x.title===c.title)?.ingredients)}</section>`).join('')}</section>${art?.placement.startsWith('next-')?sketch:''}<aside class="margin">${notes.length ? `<div class="margin-note"><h2>Margin notes</h2>${notes.map(n=>`<p>${noteHTML(n,r.source)}</p>`).join('')}</div>` : ''}${art&&art.placement!=='between'&&!art.placement.startsWith('next-')?sketch:''}</aside></div>${art?.placement==='between'?sketch:''}${r.steps.length||(r.components||[]).some(c=>c.steps?.length)?'<section class="method"><h2>Method</h2>'+methodList(r.steps):''}${(r.components||[]).filter(c=>c.steps?.length).map(c=>`<h3>${escape(c.title)}</h3>${methodList(c.steps)}`).join('')}${r.steps.length||(r.components||[]).some(c=>c.steps?.length)?'</section>':''}${uncertainty ? `<aside class="unspecified"><p>${escape(uncertainty).replace(/^(\*.*?number\.)/,'<em>$1</em><br>')}</p></aside>` : ''}${trialSection(r)}</article><div class="recipe-outside-footer">${bookFooter('#recipe/'+record.id)}</div>`;
 }
 let currentHash=location.hash||'#cover';
 function render() {
@@ -67,6 +66,7 @@ function render() {
  else
  if(hash==='#cover') { book.innerHTML=cover(); title='The notebook'; }
  else if(hash==='#contents') { book.innerHTML=contents(); title='Contents';bindContents(recipes,sections,saveBook,render,recipeOrder,async(mode,ids)=>{await saveBookState([],undefined,mode,ids);await refreshLibrary();render();},manualRecipeIds); }
+ else if(hash===combinationRoute){book.innerHTML=combinationPage(bookPages(recipes,sections),bookFooter(combinationRoute));title=combinationTitle;}
  else if(recipe) { book.innerHTML=recipePage(recipe); title=recipe.title;bindTrials(recipe,async()=>{await refreshLibrary();render();const trials=document.querySelector('.prior-trials');trials?.scrollIntoView({block:'start'});trials?.focus({preventScroll:true});}); }
  else { book.innerHTML=`<article class="paper missing"><h1>A missing page</h1><p>This recipe isn’t in the notebook yet.</p><a class="open-book" href="#contents">Back to contents</a></article>`; title='Page not found'; }
  document.title=title+' · Recipe';

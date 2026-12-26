@@ -14,3 +14,16 @@ test('service worker saves the complete shell and serves navigation/assets witho
  let build;handlers.message({data:{type:'GET_BUILD'},ports:[{postMessage:value=>build=value.build}]});assert.equal(build,'v5');
  handlers.message({data:{type:'SKIP_WAITING'},waitUntil:p=>promise=p});assert.equal(skipped,true);
 });
+
+
+test('a stale CDN asset prevents a mixed-version offline shell from installing',async()=>{
+ const {createHash,webcrypto}=await import('node:crypto');const expected=createHash('sha256').update('new chapter').digest('hex');
+ const source=(await readFile('public/sw.js','utf8')).replace('const INTEGRITY = {};',`const INTEGRITY = ${JSON.stringify({'./contents.js':expected})};`);
+ for(const [body,shouldPass] of [['old recipe row',false],['new chapter',true]]){
+  const handlers={},saved=new Map();
+  vm.runInNewContext(source,{URL,Request,Response,crypto:webcrypto,Uint8Array,self:{location:{href:'https://example.test/recipes/sw.js',origin:'https://example.test'},addEventListener:(name,fn)=>handlers[name]=fn},fetch:async req=>new Response(new URL(req.url).pathname.endsWith('/contents.js')?body:'other asset'),caches:{open:async()=>({put:async(key)=>saved.set(key,true)})}});
+  let install;handlers.install({waitUntil:p=>install=p});
+  if(shouldPass){await install;assert.ok(saved.has('https://example.test/recipes/contents.js'));}
+  else {await assert.rejects(install,/revision mismatch: .\/contents.js/);assert.ok(!saved.has('https://example.test/recipes/contents.js'));}
+ }
+});

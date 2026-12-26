@@ -18,9 +18,17 @@ async function filesAt(directory){const entries=await readdir(directory,{withFil
 const digest=createHash('sha256');
 for(const path of await filesAt('public')){digest.update(path);digest.update(await readFile(path));}
 const revision=digest.digest('hex').slice(0,16);
-const sw=await readFile('dist/sw.js','utf8');
-await writeFile('dist/sw.js',sw.replace(/const CACHE = '[^']+';/,`const CACHE = 'recipe-notebook-${revision}';`));
-console.log(`Offline cache revision: ${revision}`);
-
 const app=await readFile('dist/app.js','utf8');
 await writeFile('dist/app.js',app.replace("const APP_BUILD='development';",`const APP_BUILD='${revision}';`));
+
+// Hash the final emitted bytes (including the app build ID). Never activate a
+// new offline shell if CDN propagation supplies files from an older release.
+const integrity={};
+for(const path of await filesAt('dist')){
+ if(path==='dist/sw.js')continue;
+ integrity['./'+path.slice(5)]=createHash('sha256').update(await readFile(path)).digest('hex');
+}
+integrity['./']=integrity['./index.html'];
+const sw=await readFile('dist/sw.js','utf8');
+await writeFile('dist/sw.js',sw.replace(/const CACHE = '[^']+';/,`const CACHE = 'recipe-notebook-${revision}';`).replace('const INTEGRITY = {};',`const INTEGRITY = ${JSON.stringify(integrity)};`));
+console.log(`Offline cache revision: ${revision}`);

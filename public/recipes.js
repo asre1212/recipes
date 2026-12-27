@@ -2426,5 +2426,78 @@ export const recipes = [
     ],
     "unspecified": "",
     "components": []
+  },
+  {
+    "id": "mary-os-irish-soda-bread-scones-food52",
+    "title": "Copycat Mary O’s Irish Soda Bread Scones (Food52)",
+    "category": "Sides",
+    "cuisine": null,
+    "source": "https://food52.com/recipes/91068-how-to-make-mary-os-irish-soda-bread-scones",
+    "ingredients": [
+      [
+        "4 cups (480g)",
+        "all-purpose flour"
+      ],
+      [
+        "½ cup (100g)",
+        "granulated sugar"
+      ],
+      [
+        "4 tsp",
+        "baking powder"
+      ],
+      [
+        "½ tsp",
+        "baking soda"
+      ],
+      [
+        "1½ tsp",
+        "kosher salt"
+      ],
+      [
+        "¾ cup (170g)",
+        "cold unsalted butter, cubed"
+      ],
+      [
+        "1 cup",
+        "raisins"
+      ],
+      [
+        "⅔ cup",
+        "buttermilk, or milk + ½ tsp lemon juice"
+      ],
+      [
+        "⅔ cup",
+        "heavy cream for the dough"
+      ],
+      [
+        "1",
+        "egg yolk for the wash"
+      ],
+      [
+        "2 tbsp",
+        "heavy cream for the wash"
+      ],
+      [
+        "",
+        "strawberry jam, softened butter and flaky sea salt to serve"
+      ]
+    ],
+    "steps": [
+      "Set the middle rack and heat the oven to 425°F. Grease all 12 wells of a muffin tin generously.",
+      "Whisk the flour, sugar, baking powder, baking soda and kosher salt together.",
+      "Quickly rub in the butter with your fingertips until only coarse crumbs remain.",
+      "Toss in the raisins. Fold in the buttermilk and ⅔ cup cream just until no dry flour remains.",
+      "Scoop the dough evenly into the tin without packing it down.",
+      "Beat the yolk with 2 tbsp cream and brush the tops.",
+      "Bake 22–25 minutes until golden. A toothpick should come out nearly clean and the centers should reach at least 190°F.",
+      "Split while warm and serve with jam, butter and flaky salt."
+    ],
+    "notes": [
+      "Makes 12 large scones.",
+      "Nea Arentzen, Food52 — https://food52.com/recipes/91068-how-to-make-mary-os-irish-soda-bread-scones"
+    ],
+    "unspecified": "",
+    "components": []
   }
 ];

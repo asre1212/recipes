@@ -1,0 +1,21 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {recipes} from '../public/recipes.js';
+import {arrangeBook, defaultSections, sectionFor} from '../public/sections.js';
+import {contentsPage, titleMatches} from '../public/contents.js';
+import {bookPages, pageForRecipe} from '../public/book-pages.js';
+test('Shanghai butter mochi has one dessert notebook page with checked ingredients, both textures and bake schedule', () => {
+ const id = 'crispy-shanghai-butter-mochi';
+ const matches = recipes.filter(r => r.id === id || /shanghai butter mochi/i.test(r.title));
+ assert.equal(matches.length, 1);
+ const [r] = matches;
+ assert.equal(r.source, 'https://www.okonomikitchen.com/crispy-shanghai-butter-mochi/');
+ assert.deepEqual(r.ingredients.map(i => i[0]), ['1 large (52 g)','3½ tbsp + 1 tsp (45 g)','½ tbsp (10 g)','1 tsp','⅓ cup + 2 tbsp + 1 tsp (115 mL)','3 tbsp (42 g)','⅛ tsp (1 g)','2 tsp','⅓ cup + 2½ tbsp (75 g)','3½ tbsp (28 g)']);
+ assert.match(r.notes.join(' '), /8 pieces.*26 g.*100 mL.*55 g.*omit milk powder/);
+ assert.match(r.steps.join(' '), /425°F.*104–122°F.*15 minutes.*90%.*400°F.*10 minutes.*350°F.*18–20 minutes.*400°F/);
+ const book = arrangeBook(recipes, defaultSections);
+ assert.equal(sectionFor(book.find(x=>x.id===id),defaultSections).id, 'desserts');
+ assert.equal(contentsPage(book,defaultSections,'').split('href="#recipe/'+id+'"').length-1,1);
+ assert.ok(pageForRecipe(bookPages(book,defaultSections),id));
+ assert.ok(titleMatches(r.title, 'butter mochi'));
+});

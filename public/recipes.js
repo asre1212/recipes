@@ -2499,5 +2499,70 @@ export const recipes = [
     ],
     "unspecified": "",
     "components": []
+  },
+  {
+    "id": "crispy-shanghai-butter-mochi",
+    "title": "Crispy Shanghai Butter Mochi",
+    "category": "Desserts",
+    "cuisine": null,
+    "source": "https://www.okonomikitchen.com/crispy-shanghai-butter-mochi/",
+    "ingredients": [
+      [
+        "1 large (52 g)",
+        "egg, at room temperature"
+      ],
+      [
+        "3½ tbsp + 1 tsp (45 g)",
+        "white sugar"
+      ],
+      [
+        "½ tbsp (10 g)",
+        "honey (or condensed milk or additional sugar)"
+      ],
+      [
+        "1 tsp",
+        "vanilla extract"
+      ],
+      [
+        "⅓ cup + 2 tbsp + 1 tsp (115 mL)",
+        "whole milk"
+      ],
+      [
+        "3 tbsp (42 g)",
+        "salted butter, melted"
+      ],
+      [
+        "⅛ tsp (1 g)",
+        "kosher salt"
+      ],
+      [
+        "2 tsp",
+        "milk powder (optional)"
+      ],
+      [
+        "⅓ cup + 2½ tbsp (75 g)",
+        "mochiko (glutinous rice flour)"
+      ],
+      [
+        "3½ tbsp (28 g)",
+        "tapioca starch"
+      ]
+    ],
+    "steps": [
+      "Coat each mold heavily with softened butter. For extra crunch, add coarse sugar and shake out the surplus. Refrigerate the molds while mixing.",
+      "Preheat to 425°F. Melt butter and bring milk to 104–122°F.",
+      "Beat egg, sugar, honey and vanilla to combine. Mix in melted butter, milk, salt and optional milk powder.",
+      "Sift the rice flour and tapioca starch over the liquid; mix until incorporated. Pass through a fine sieve and leave the batter for 15 minutes.",
+      "Whisk again, fill each chilled mold to 90%, and tap the molds against the counter to release trapped bubbles.",
+      "Put the molds in the oven, turn the heat down to 400°F and cook for 10 minutes. Lower to 350°F for another 18–20 minutes.",
+      "If the tops are pale, return to 400°F for a few minutes until well browned. Let the mochi cool briefly before releasing them from the molds."
+    ],
+    "notes": [
+      "Yield: 8 pieces. Total time: 50 minutes (20 minutes prep, about 30 minutes baking). The ingredient list is the lighter, soft and chewy version.",
+      "Thick and chewy variation: use ½ large egg (26 g), ⅓ cup + 1 tbsp whole milk (100 mL), and ⅓ cup + ½ tbsp mochiko (55 g); omit milk powder. Keep all other quantities and the baking method unchanged.",
+      "Recipe credit: Lisa Kitahara, Okonomi Kitchen — https://www.okonomikitchen.com/crispy-shanghai-butter-mochi/"
+    ],
+    "unspecified": "",
+    "components": []
   }
 ];
